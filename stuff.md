@@ -6,6 +6,10 @@ collectionpage: stuff
 permalink: /stuff/
 ---
 
+### [OpenHue: Philips Hue controls in your Mac menu bar](/stuff/openhue/)
+
+A native macOS menu bar app for Philips Hue Bluetooth lights. Toggle power with a click and adjust brightness, color, or white temperature without a Hue Bridge or your phone.
+
 ### [Vibefullness: a breathing pause for vibe coding](/stuff/vibefullness/)
 
 A Codex and Claude Code plugin that fills your screen with an ambient forest while the agent works, and clears it the moment the answer lands. The point is not the video, the point is the pause.
